@@ -27,7 +27,7 @@ My initial reaction was:
 
 They pointed me to **ISM-2080**:
 
-> “Password complexity requirements are not imposed for passwords.”
+> Password complexity requirements are not imposed for passwords.
 
 They were right.
 
@@ -41,7 +41,7 @@ Another password-related ISM change that I see catch people out concerns maximum
 
 The ISM now states:
 
-> “Generally, credentials should not need to be changed…”
+> Generally, credentials should not need to be changed…
 
 In December 2025, **ISM-1590** was updated to remove the previous requirement for user credentials to be changed at least every 12 months.
 
@@ -67,9 +67,7 @@ The result is a shift away from passwords designed primarily to satisfy technica
 
 Instead of something like:
 
-```text
-P@ssw0rd1!
-```
+`P@ssw0rd1!`
 
 the objective is closer to a long passphrase composed of unrelated words.
 
@@ -102,23 +100,7 @@ Password expiry creates another predictable behaviour.
 
 If we're forcing users to change their password every three or twelve months, how many users are really generating a completely new password each time?
 
-A password such as:
-
-```text
-Summer2025!
-```
-
-might become:
-
-```text
-Summer2026!
-```
-
-or:
-
-```text
-Summer2025!1
-```
+A password such as `Summer2025!` might become `Summer2026!` or `Summer2025!1`.
 
 The organisation technically has password rotation.
 
@@ -136,9 +118,7 @@ There is another part of this change that I think is easy to overlook.
 
 If an organisation disables complexity requirements and routine password expiry tomorrow, users who have spent years being told to create passwords like:
 
-```text
-Password1!
-```
+`Password1!`
 
 aren't suddenly going to start creating strong passphrases.
 

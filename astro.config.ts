@@ -20,7 +20,7 @@ import { transformerFileName } from "./src/utils/transformers/fileName";
 import config from "./astro-paper.config";
 
 export default defineConfig({
-  site: "https://jdsecdef.github.io/",
+  site: "https://jdsecurity.dev",
   integrations: [
     mdx(),
     sitemap({

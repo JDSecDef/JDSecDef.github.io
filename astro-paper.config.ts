@@ -2,11 +2,11 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://jdsecdef.github.io/",
+    url: "https://jdsecurity.dev",
     title: "JD//Security",
     description: "Cyber security research, technical writing, and projects.",
     author: "James Duncan",
-    profile: "https://jdsecdef.github.io",
+    profile: "https://jdsecurity.dev",
     ogImage: "default-og.png",
     lang: "en",
     timezone: "Australia/Sydney",
@@ -23,8 +23,7 @@ export default defineAstroPaperConfig({
     showArchives: true,
     showBackButton: true,
     editPost: {
-      enabled: true,
-      url: "https://github.com/JDSecDef/JDSecDef.github.io/edit/main/",
+      enabled: false,
     },
     search: "pagefind",
   },
