@@ -2,10 +2,10 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://astro-paper.pages.dev/",
-    title: "AstroPaper",
-    description: "A minimal, responsive and SEO-friendly Astro blog theme.",
-    author: "Sat Naing",
+    url: "https://jdsecdef.github.io/",
+    title: "JDSecDef",
+    description: "JDSecDef Blog Site",
+    author: "James Duncan",
     profile: "https://satna.ing",
     ogImage: "default-og.jpg",
     lang: "en",
@@ -31,7 +31,7 @@ export default defineAstroPaperConfig({
   socials: [
     { name: "github",   url: "https://github.com/satnaing/astro-paper" },
     { name: "x",        url: "https://x.com/username" },
-    { name: "linkedin", url: "https://www.linkedin.com/in/username/" },
+    { name: "linkedin", url: "https://www.linkedin.com/in/jamesduncan2/" },
     { name: "mail",     url: "mailto:yourmail@gmail.com" },
   ],
   shareLinks: [
