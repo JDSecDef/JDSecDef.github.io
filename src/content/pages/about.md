@@ -1,37 +1,58 @@
 ---
 title: "About"
-description: "Test A bit about me and this blog."
+description: "A bit about me and this blog."
 ---
 
-AstroPaper is a minimal, accessible and SEO-friendly blog theme built with [Astro](https://astro.build/) and [Tailwind CSS](https://tailwindcss.com/).
+# About
 
-![Astro Paper](@/assets/images/astropaper-og.jpg)
+I’m James Duncan, a cyber security practitioner with a background spanning ICT, cyber security, offensive security, and security engineering.
 
-AstroPaper provides a solid foundation for blogs, or even portfolios\_ with full markdown support, built-in dark mode, and a clean layout that works out-of-the-box.
+My main areas of interest are Active Directory and Windows security, detection engineering, penetration testing, application control, and understanding how real-world attacks can be detected and mitigated.
 
-The blog posts in this theme also serve as guides, docs or example articles\_ making AstroPaper a flexible starting point for your next content-driven site.
+A lot of my work involves building, breaking, and analysing systems to better understand how security controls behave in practice. I particularly enjoy the point where offensive and defensive security meet: understanding how an attack works, identifying the telemetry it produces, and turning that knowledge into practical detection and mitigation advice.
 
-## Features
+## What I write about
 
-AstroPaper comes with a set of useful features that make content publishing easy and effective:
+This site is where I document things I’ve learned through research, lab work, development, and practical experience.
 
-- SEO-friendly
-- Fast performance
-- Light & dark mode
-- Highly customizable
-- Organizable blog posts
-- Responsive & accessible
-- Static search with [PageFind](https://pagefind.app/)
-- Automatic social image generation
+Topics will generally include:
 
-and so much more.
+* Active Directory and Windows security
+* Detection engineering and security monitoring
+* Offensive security techniques
+* Application control
+* Cyber security architecture and hardening
+* Security tooling and development
+* Australian cyber security guidance and the Information Security Manual
+* Lessons learned from building and operating security labs
 
-## Show your support
+My aim is to focus on practical technical content, particularly where I’ve tested something, encountered an unexpected result, or think there is value in explaining the reasoning behind a security control rather than simply repeating established guidance.
 
-If you like [AstroPaper](https://github.com/satnaing/astro-paper), consider giving it a star ⭐️.
+## Background
 
-Found a bug 🐛 or have an improvement ✨ in mind? Feel free to open an [issue](https://github.com/satnaing/astro-paper/issues), submit a [pull request](https://github.com/satnaing/astro-paper/pulls) or start a [discussion](https://github.com/satnaing/astro-paper/discussions).
+My professional experience includes penetration testing, purple team activities, Active Directory security, Windows security, security architecture, detection engineering, and assessing security controls in complex enterprise environments.
 
-If you find this theme helpful, you can also [sponsor me on GitHub](https://github.com/sponsors/satnaing) or [buy me a coffee](https://buymeacoffee.com/satnaing) to show your support — every penny counts.
+I hold a number of industry certifications including OSCP, CISSP, CCSP, CISM, CISA, CRISC, GPEN and GDSA.
 
-Kyay zuu! 🙏🏼
+## Projects
+
+I enjoy building tools and security labs to explore techniques in more depth.
+
+Some of my projects are available on [GitHub](https://github.com/JDSecDef).
+
+You can find current and future projects on the [Projects](/projects/) page.
+
+## Why this site exists
+
+I created this site primarily as a place to publish longer-form technical material that doesn’t fit particularly well into a social media post.
+
+## Elsewhere
+
+You can also find me on:
+
+* [GitHub](https://github.com/JDSecDef)
+* [LinkedIn](https://www.linkedin.com/in/jamesduncan2/)
+
+---
+
+The views expressed on this site are my own and do not necessarily represent the views of my employer or any organisation with which I am associated.
