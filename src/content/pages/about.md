@@ -3,8 +3,6 @@ title: "About"
 description: "A bit about me and this blog."
 ---
 
-# About
-
 I’m James Duncan, a cyber security practitioner with a background spanning ICT, cyber security, offensive security, and security engineering.
 
 My main areas of interest are Active Directory and Windows security, detection engineering, penetration testing, application control, and understanding how real-world attacks can be detected and mitigated.
