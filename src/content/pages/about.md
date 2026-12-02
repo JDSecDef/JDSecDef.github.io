@@ -49,7 +49,7 @@ I created this site primarily as a place to publish longer-form technical materi
 You can also find me on:
 
 * [GitHub](https://github.com/JDSecDef)
-* [LinkedIn](https://www.linkedin.com/in/jamesduncan2/)
+* [LinkedIn](https://www.linkedin.com/in/jdsecurity/)
 
 ---
 

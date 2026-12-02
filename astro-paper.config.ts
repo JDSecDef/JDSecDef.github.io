@@ -28,7 +28,7 @@ export default defineAstroPaperConfig({
     search: "pagefind",
   },
   socials: [
-    { name: "linkedin", url: "https://www.linkedin.com/in/jamesduncan2/" },
+    { name: "linkedin", url: "https://www.linkedin.com/in/jdsecurity/" },
     { name: "github",   url: "https://github.com/JDSecDef"},
   ],
   shareLinks: [
