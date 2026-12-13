@@ -155,7 +155,7 @@ I recommend completing the controls matrix before finalising the assessment repo
 #### Give the Assessment Report the Attention It Deserves
 By the time I reached the report, I was tired and ready to be finished. It still needed one last push.
 
-!![one does not meme](/images/irap-2/one_does_not.jpg)
+!![one does not meme](/images/irap-2/one-does-not.jpg)
 
 The report is a key deliverable through which others judge the quality of your assessment. Thorough testing can lose much of its value if the findings are unclear, unsupported or difficult to follow. Give the report the time it deserves: it is a key assessment output, and its quality reflects on your professional standing.
 
