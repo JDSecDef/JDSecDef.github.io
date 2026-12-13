@@ -127,7 +127,7 @@ Your favourite AI can help explain unfamiliar commands and suggest testing appro
 
 <figure>
   <img
-    src="/images/irap-2/wizard_cat.gif"
+    src="/images/irap-2/Wizard_cat.gif"
     alt="A cat wearing a wizard hat at a keyboard"
     loading="lazy"
     style="display: block; margin: 0 auto; max-width: 100%; height: auto;"
