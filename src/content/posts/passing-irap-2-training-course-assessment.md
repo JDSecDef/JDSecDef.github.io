@@ -51,6 +51,7 @@ To pass IRAP 2.0, you need to successfully pass the following three assessment p
 I've sat many cyber security exams prior to this so my approach to these types of exams is well practised. The IRAP exam is open-book, meaning you can look up information on the internet, and I used this to verify some of my answers, after all, I didn't want to fail and lose my IRAP membership. However, I may have attempted to verify a bit too much, as with 10 minutes left of the exam timer, I still had 8 questions incomplete, 5 of them being short-answer questions.
 
 ![[Image from iOS.gif]]
+
 Caption - What the exam proctors saw of me with 10 minutes remaining on the exam. 
 
 Thankfully, I was able to complete all questions with 3 minutes to spare. 
@@ -65,7 +66,8 @@ By the time I got to writing the report, I had a clear picture of which controls
 ### Severe Deficiency in your IRAP Report? Insta Fail 
 ASD’s public guidance sets two conditions for passing the report assessment. Your report needs enough evidence to show that you tested controls in the lab, and it must have no deficiencies rated _severe_ under the marking rubric. See the [IRAP Training Course and Assessment Guidance](https://www.cyber.gov.au/sites/default/files/2026-05/IRAP%20Training%20Course%20and%20Assessment%20Guidance.pdf#page=8) for further information.
 
-![image](/images/irap-2/not_pass.jpg)
+
+![not pass meme](/images/irap-2/not_pass.jpg)
 
 The instructors emphasise avoiding severe deficiencies: a report containing one will not meet the minimum passing standard. These are clearly documented, and the instructors explain what to avoid. Most are straightforward, although some may require breaking old habits. For example, describing a system as “IRAP certified” is a severe deficiency. Many of these deficiencies involve assessors exceeding their remit or authority. An IRAP assessor’s role is to explain what was assessed, what the evidence demonstrated and where gaps remain.  Its not the IRAP assessor's role to accept risk or authorise a system for use. 
 
