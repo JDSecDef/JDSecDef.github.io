@@ -49,8 +49,7 @@ To pass IRAP 2.0, you need to successfully pass the following three assessment p
 I've sat many cyber security exams prior to this so my approach to these types of exams is well practised. The IRAP exam is open-book, meaning you can look up information on the internet, and I used this to verify some of my answers, after all, I didn't want to fail and lose my IRAP membership. However, I may have attempted to verify a bit too much, as with 10 minutes left of the exam timer, I still had 8 questions incomplete, 5 of them being short-answer questions.
 
 ![stress gif](/images/irap-2/stress.gif)
-
-Caption - What the exam proctors saw of me with 10 minutes remaining on the exam. 
+*What the exam proctors saw of me with 10 minutes remaining on the exam*
 
 Thankfully, I was able to complete all questions with 3 minutes to spare. 
 
@@ -126,7 +125,17 @@ For a multi-host Active Directory practice environment, consider [Game of Active
 
 Your favourite AI can help explain unfamiliar commands and suggest testing approaches. Make sure you understand what a command does before running it and can interpret the output yourself.
 
-![Wizard cat testing security controls](/images/irap-2/wizard_cat.gif)
+<figure>
+  <img
+    src="/images/irap-2/wizard_cat.gif"
+    alt="A cat wearing a wizard hat at a keyboard"
+    loading="lazy"
+    style="display: block; margin: 0 auto; max-width: 100%; height: auto;"
+  />
+  <figcaption style="text-align: center; font-size: 0.9em; font-style: italic;">
+    Trying to summon evidence the control actually works
+  </figcaption>
+</figure>
 
 ##### Use Tools to Work Efficiently
 Assessing controls does not mean collecting every piece of evidence manually or repeating the same test for each control. A configuration export or assessment script may provide evidence relevant to several controls that share an underlying technology.
