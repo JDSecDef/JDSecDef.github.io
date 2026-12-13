@@ -22,12 +22,10 @@ After submitting my report and controls matrix, I was pleased to hear I’d pass
 If you’re considering the course, either as a new candidate or as a returning assessor, here’s what I found different, what to expect and how I’d prepare if I were doing it again.
 
 ![IRAP assessment pass result](/images/irap-2/irap_pass.png)
-
-Caption "The news I had been waiting for"
+*The news I had been waiting for*
 
 ![IRAP assessment pass marks](/images/irap-2/irap_marks.png)
-
-Caption "the pass marks"
+*The pass marks*
 
 ### What to expect
 As with previous versions of the course, you’re expected to come in with experience assessing systems against Australian Government security frameworks, including the Information Security Manual (ISM). The biggest change I noticed in IRAP 2.0 was how much hands-on testing experience the course assumes. If most of your assessment experience has been reviewing documentation and conducting interviews, this part may catch you off guard. In my course, we spent roughly half our time learning how ASD expects assessments to be conducted and reported, and the other half putting that into practice in a virtual lab.
@@ -128,7 +126,7 @@ For a multi-host Active Directory practice environment, consider [Game of Active
 
 Your favourite AI can help explain unfamiliar commands and suggest testing approaches. Make sure you understand what a command does before running it and can interpret the output yourself.
 
-![gif](/images/irap-2/wizard_cat.gif)
+![Wizard cat testing security controls](/images/irap-2/wizard_cat.gif)
 
 ##### Use Tools to Work Efficiently
 Assessing controls does not mean collecting every piece of evidence manually or repeating the same test for each control. A configuration export or assessment script may provide evidence relevant to several controls that share an underlying technology.
