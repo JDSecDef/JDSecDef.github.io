@@ -50,7 +50,7 @@ To pass IRAP 2.0, you need to successfully pass the following three assessment p
 ### My Exam Experience
 I've sat many cyber security exams prior to this so my approach to these types of exams is well practised. The IRAP exam is open-book, meaning you can look up information on the internet, and I used this to verify some of my answers, after all, I didn't want to fail and lose my IRAP membership. However, I may have attempted to verify a bit too much, as with 10 minutes left of the exam timer, I still had 8 questions incomplete, 5 of them being short-answer questions.
 
-![[Image from iOS.gif]]
+![stress gif](/images/irap-2/stress.gif)
 
 Caption - What the exam proctors saw of me with 10 minutes remaining on the exam. 
 
@@ -66,8 +66,7 @@ By the time I got to writing the report, I had a clear picture of which controls
 ### Severe Deficiency in your IRAP Report? Insta Fail 
 ASD’s public guidance sets two conditions for passing the report assessment. Your report needs enough evidence to show that you tested controls in the lab, and it must have no deficiencies rated _severe_ under the marking rubric. See the [IRAP Training Course and Assessment Guidance](https://www.cyber.gov.au/sites/default/files/2026-05/IRAP%20Training%20Course%20and%20Assessment%20Guidance.pdf#page=8) for further information.
 
-
-![not pass meme](/images/irap-2/not_pass.jpg)
+![Not pass meme](/images/irap-2/not-pass.jpg)
 
 The instructors emphasise avoiding severe deficiencies: a report containing one will not meet the minimum passing standard. These are clearly documented, and the instructors explain what to avoid. Most are straightforward, although some may require breaking old habits. For example, describing a system as “IRAP certified” is a severe deficiency. Many of these deficiencies involve assessors exceeding their remit or authority. An IRAP assessor’s role is to explain what was assessed, what the evidence demonstrated and where gaps remain.  Its not the IRAP assessor's role to accept risk or authorise a system for use. 
 
@@ -149,7 +148,7 @@ I recommend completing the controls matrix before finalising the assessment repo
 #### Give the Assessment Report the Attention It Deserves
 By the time I reached the report, I was tired and ready to be finished. It still needed one last push.
 
-![image](/images/irap-2/one_does_not.jpg)
+!![one does not meme](/images/irap-2/one_does_not.jpg)
 
 The report is a key deliverable through which others judge the quality of your assessment. Thorough testing can lose much of its value if the findings are unclear, unsupported or difficult to follow. Give the report the time it deserves: it is a key assessment output, and its quality reflects on your professional standing.
 
