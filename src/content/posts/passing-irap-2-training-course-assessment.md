@@ -71,7 +71,7 @@ I've sat many cyber security exams prior to this so my approach to these types o
     style="display: block; margin: 0 auto; max-width: 100%; height: auto;"
   />
   <figcaption style="text-align: center; margin: 0.5rem 0 0; font-size: 0.9em; font-style: italic;">
-    What the exam proctors saw with 10 minutes remaining.
+    What the exam proctors saw with 10 minutes remaining
   </figcaption>
 </figure>
 
@@ -120,7 +120,7 @@ My suggested reading list is:
 - Protective Security Policy Framework (PSPF)
 - Strategies to Mitigate Cyber Security Incidents, including the Essential Eight.
 
-The [IRAP resources page](https://www.cyber.gov.au/irap/irap-resources) and [course overview](https://www.cyber.gov.au/irap/who-are-asds-training-providers) are useful starting points for finding these publications. [cyber.gov.au](https://www.cyber.gov.au/irap/irap-resources)
+The [IRAP resources page](https://www.cyber.gov.au/irap/irap-resources) and [course overview](https://www.cyber.gov.au/irap/who-are-asds-training-providers) are useful starting points for finding these publications.
 
 ### Understand the authorisation boundary
 A critical part of the course was understanding the environment’s authorisation boundary and how it related to the assessment boundary. The authorisation boundary identifies the system components to be authorised for operation, while the assessment boundary defines what is being assessed. Understanding both is important when planning your assessment.
@@ -156,9 +156,6 @@ Your favourite AI can help explain unfamiliar commands and suggest testing appro
     loading="lazy"
     style="display: block; margin: 0 auto; max-width: 100%; height: auto;"
   />
-  <figcaption style="text-align: center; font-size: 0.9em; font-style: italic;">
-    Trying to summon evidence the control actually works
-  </figcaption>
 </figure>
 
 #### Use Tools to Work Efficiently
