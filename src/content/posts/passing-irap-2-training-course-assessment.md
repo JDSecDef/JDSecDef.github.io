@@ -21,10 +21,12 @@ After submitting my report and controls matrix, I was pleased to hear I’d pass
 
 If you’re considering the course, either as a new candidate or as a returning assessor, here’s what I found different, what to expect and how I’d prepare if I were doing it again.
 
-![image](/images/irap-2/irap_pass.png)
+![IRAP assessment pass result](/images/irap-2/irap_pass.png)
+
 Caption "The news I had been waiting for"
 
-![image](/images/irap-2/irap_marks.png)
+![IRAP assessment pass marks](/images/irap-2/irap_marks.png)
+
 Caption "the pass marks"
 
 ### What to expect
