@@ -1,6 +1,6 @@
 ---
 author: James Duncan
-pubDatetime: 2026-12-13T23:00:00+11:00
+pubDatetime: 2026-12-14T23:00:00+11:00
 title: "Passing the New IRAP 2.0 Training Course and Assessment"
 slug: passing-irap-2-training-course-assessment
 featured: false
@@ -15,22 +15,11 @@ description: "My experience completing the IRAP 2.0 course and assessment, with 
 
 # Passing the New IRAP 2.0 Training Course and Assessment
 
-I first became an IRAP assessor in 2022. Four years later, I was back in training, this time through the [Australian Information Security Academy (AusISA)](https://ausinfosec.academy/), testing ISM controls in a simulated environment and documenting what the evidence showed. The updated IRAP 2.0 course marked a significant change from previous IRAP courses, with an increased focus on assessing controls using a variety of assessment techniques. I welcomed these changes. This isn’t a token course you complete just to become an IRAP assessor; it tests your assessment abilities and teaches you a few new things along the way. 
+I first became an IRAP assessor in 2022, and four years later to retain my IRAP membership, I had to attend the new IRAP 2.0 Training Course and successfully pass the assessment. The training course was delivered through the  [Australian Information Security Academy (AusISA)](https://ausinfosec.academy/). The updated course marks a significant change from previous versions of the course, with greater emphasis on assessing controls through a variety of techniques, particularly direct, hands-on testing at the system level. That practical focus aligns closely with my assessment background, so I welcomed the changes. After completing the exam and submitting my report and controls matrix, I was pleased to hear I’d passed all assessment components. I scored **94.3% on the exam**, **2.5 out of 3 for the controls matrix** and **13 out of 15 for the report**.
 
-After submitting my report and controls matrix, I was pleased to hear I’d passed. I scored **94.3% on the exam**, **2.5 out of 3 for the controls matrix** and **13 out of 15 for the report**.
+If you're an existing IRAP assessor still needing to complete the course or someone looking to join IRAP for the first time, expect to put your assessment skills to the test and to learn a few new things along the way. 
 
-If you’re considering the course, either as a new candidate or as a returning assessor, here’s what I found different, what to expect and how I’d prepare if I were doing it again.
-
-<figure>
-  <img
-    src="/images/irap-2/irap_pass.png"
-    alt="IRAP assessment pass marks"
-    style="display: block; margin: 0 auto; max-width: 100%; height: auto;"
-  />
-  <figcaption style="text-align: center; margin: 0.5rem 0 0; font-size: 0.9em; font-style: italic;">
-    The news I had been waiting for
-  </figcaption>
-</figure>
+Here's what to expect and how Id' prepare if I were doing it again. 
 
 <figure>
   <img
@@ -39,30 +28,55 @@ If you’re considering the course, either as a new candidate or as a returning 
     style="display: block; margin: 0 auto; max-width: 100%; height: auto;"
   />
   <figcaption style="text-align: center; margin: 0.5rem 0 0; font-size: 0.9em; font-style: italic;">
-    The pass marks
+    My IRAP 2.0 assessment results
   </figcaption>
 </figure>
 
 ## What to expect
-As with previous versions of the course, you’re expected to come in with experience assessing systems against Australian Government security frameworks, including the Information Security Manual (ISM). The biggest change I noticed in IRAP 2.0 was how much hands-on testing experience the course assumes. If most of your assessment experience has been reviewing documentation and conducting interviews, this part may catch you off guard. In my course, we spent roughly half our time learning how ASD expects assessments to be conducted and reported, and the other half putting that into practice in a virtual lab.
+As with previous versions of the course, you’re expected to arrive with experience assessing systems against Australian Government security frameworks, including the Information Security Manual (ISM). The biggest change I noticed in IRAP 2.0 was the level of hands-on technical assessment experience assumed. If most of your assessment work has involved reviewing documentation and conducting interviews, this may catch you off guard. There is still documentation to review and interviews to be conducted, but for many of the controls in the lab, direct hands-on technical testing provided stronger evidence of whether they were implemented effectively or not. We spent roughly half our time learning how ASD expects assessments to be conducted and reported, and the other half putting that into practice in a virtual lab.
 
-Alongside the lessons and lab work, there are three parts to the assessment. You write daily reflections on what you’ve learned, sit an exam, and use the evidence you’ve gathered in the lab to complete a mock IRAP report and controls matrix.
+For me, this practical emphasis is a much needed improvement to the overall IRAP assessment approach. When a control is meant to enforce a rule on a system, checking the configuration and observing what actually happens provides a stronger type of evidence. This approach ultimately gives system owners and authorising officers a more accurate picture of their security posture. 
+### A practical example
 
-For me, the emphasis on hands-on testing is a much-needed improvement. Documentation and interviews are still the right approach for some controls. When a control is meant to enforce a rule on a system, being able to jump onto that system and see what actually happens can give you stronger evidence. It also gives system owners and authorising officers a clearer picture of what you checked and why you reached your finding.
+Consider ISM-1622:
 
-So, what does that look like in practice? You might try to run a benign executable that application control should block, check whether PowerShell is running in Constrained Language Mode, or open Active Directory Users and Computers to see who’s in the Domain Admins group. If the executable is blocked, you know application control worked for that test. You still need to decide whether you’ve tested enough to draw a conclusion about the control as a whole.
+> PowerShell is configured to use Constrained Language Mode.
 
-To pass the course, you’ll need to test a range of ISM controls directly in the lab. If you’re preparing for the course, practise collecting evidence as you go and writing down what each check tells you. That’ll make it easier to justify your findings when you sit down to write the report.
+You could review the system’s security documentation or ask an administrator whether this has been configured. To verify those sources with stronger evidence, open PowerShell on an endpoint and inspect the current session’s language mode:
+
+```powershell
+$ExecutionContext.SessionState.LanguageMode
+```
+
+If the command returns `ConstrainedLanguage`, you have confirmed that the session you examined is operating in Constrained Language Mode and ISM-1622 has been implemented effectively. To take this one step further, to test if Constrained Language Mode is operating effectively, you could attempt a benign operation that Constrained Language Mode should restrict and check whether it is blocked. To do this, open PowerShell on an endpoint and run the following command:
+
+```powershell
+[System.Console]::WriteLine("Testing CLM")
+```
+
+If the command returns `Cannot invoke method. Method invocation is supported only on core types in this language mode.`, you have confirmed that not only is ISM-1622 is implemented, but that it is operating effectively. This illustrates an important distinction: inspecting a configuration tells you how something is set up; testing its behaviour helps establish whether it works as intended.
+
+The [IRAP Common Assessment Framework](https://www.cyber.gov.au/irap/irap-resources) uses this same control to illustrate different qualities of evidence.
+
+Other examples of hands-on technical assessment include:
+
+- Attempting to run a benign executable that application control should block.
+- Checking whether Internet Explorer 11 is disabled or removed.
+- Reviewing membership of the Domain Admins security group in Active Directory.
+
+These assessment activities combine investigating configurations with simulation testing. Choose the approach that provides appropriate evidence for the control you are assessing.
+
+During the course, you’ll need to apply these skills across a range of ISM controls in the lab. Practise collecting evidence as you go and recording what each check demonstrates. That will make it easier to justify your findings when you sit down to write the report.
 
 ### How you’re assessed
 To pass IRAP 2.0, you need to successfully pass the following three assessment pieces: 
 
-* Daily Reflections - At the end of the first four days of the course, attendees must submit a daily reflection using the provided template to capture their learnings and insights on the topics covered that day. The better documented the learnings are and the deeper the insights, the better the marks. 
-* IRAP Exam - On the afternoon of the last day of the course, you will sit the exam. The exam is three hours long, requires a minimum 80% to pass and is a combination of multiple-choice and free text answers. The exam will test your knowledge of Australian Government security frameworks, the ISM, and your assessment skills. 
-* IRAP Report and Controls Matrix - Attendees have up to 7 days after the course concludes to submit their mock IRAP report and controls matrix. These assessment pieces are completed by assessing a lab environment. The controls matrix is a reduced controls matrix (not every ISM control) so its possible to complete the assessment, report writing, and controls matrix in the allotted time frame. 
+* Daily Reflections - At the end of the first four days of the course, attendees must submit a daily reflection to capture their learnings and insights on the topics covered that day. Higher marks are awarded for stronger observations and deeper insights.
+* IRAP Exam - The exam is three hours long, requires a minimum 80% to pass and is a combination of multiple-choice and free text answers. The exam will test your knowledge of Australian Government security frameworks, the ISM, and your assessment skills. 
+* IRAP Report and Controls Matrix - Attendees have up to 7 days after the course to submit their IRAP report and controls matrix. These assessment pieces are completed by assessing a lab environment. The controls matrix is a reduced controls matrix so its possible to complete the assessment, report writing, and controls matrix in the allotted time frame. 
 
 ## My Exam Experience
-I've sat many cyber security exams prior to this so my approach to these types of exams is well practised. The IRAP exam is open-book, meaning you can look up information on the internet, and I used this to verify some of my answers, after all, I didn't want to fail and lose my IRAP membership. However, I may have attempted to verify a bit too much, as with 10 minutes left of the exam timer, I still had 8 questions incomplete, 5 of them being short-answer questions.
+The IRAP exam is open-book, allowing you to use the internet as well as AI. I used this verify some of my answers as I wanted to minimise any risk of failing and losing my IRAP membership. However, I may have attempted to verify a bit too much, as with 10 minutes left of the exam timer, I still had 8 questions to complete, 5 of them being short-answer questions.
 
 <figure>
   <img
@@ -71,7 +85,7 @@ I've sat many cyber security exams prior to this so my approach to these types o
     style="display: block; margin: 0 auto; max-width: 100%; height: auto;"
   />
   <figcaption style="text-align: center; margin: 0.5rem 0 0; font-size: 0.9em; font-style: italic;">
-    What the exam proctors saw with 10 minutes remaining
+    Me, from the exam proctors perspective, with 10 minutes remaining
   </figcaption>
 </figure>
 
@@ -82,9 +96,9 @@ As with most exams, the mix of questions ranged from easy to hard, but overall t
 ## IRAP Report and Controls Matrix
 I completed the controls matrix before starting the report. I wanted to avoid rewriting sections because of new or contradictory findings, and minimise switching between testing controls and writing the report.
 
-By the time I got to writing the report, I had a clear picture of which controls were working, where the gaps were and what evidence supported each finding. That made the report quicker to write. I could focus on explaining which findings mattered most and why.
+By the time I got to writing the report, I had a clear picture of which controls were effective, where the gaps were and what evidence supported each finding. That made the report quicker to write. I could focus on explaining which findings mattered most and why.
 
-## Severe Deficiency in your IRAP Report? Insta Fail 
+## Severe Deficiency in your IRAP Report? You Shall Not Pass!
 ASD’s public guidance sets two conditions for passing the report assessment. Your report needs enough evidence to show that you tested controls in the lab, and it must have no deficiencies rated _severe_ under the marking rubric. See the [IRAP Training Course and Assessment Guidance](https://www.cyber.gov.au/sites/default/files/2026-05/IRAP%20Training%20Course%20and%20Assessment%20Guidance.pdf#page=8) for further information.
 
 ![Not pass meme](/images/irap-2/not-pass.jpg)
@@ -95,7 +109,7 @@ The instructors emphasise avoiding severe deficiencies: a report containing one 
 These tips can help you succeed in the IRAP 2.0 course and carry through to your work as an assessor.
 
 ### Using AI 
-AI was permitted during the course, and ASD’s published guidance explicitly permits large language models during the examination, while requiring participants to independently validate their outputs. Used effectively, AI can also be a valuable tool during actual assessments.
+AI was permitted during the course, and ASD’s published guidance explicitly permits large language models during the examination, while requiring participants to independently validate their outputs.
 
 The value comes from combining AI with your existing knowledge and skills. It can help you explore technical questions, develop testing approaches, organise information and improve your writing. You still need to understand the controls, evaluate the evidence and stand behind your findings.
 
@@ -141,11 +155,11 @@ The aim is to make it easy for you, and anyone reviewing your work, to trace a f
 ### Practise Hands-On Testing
 Some controls require direct technical testing to establish whether they are implemented effectively. Be comfortable inspecting configurations, running commands and interpreting the results across different technologies.
 
-The course assumes existing technical experience; it cannot teach every skill you might need for an assessment. ASD’s course guidance makes this expectation clear. [cyber.gov.au](https://www.cyber.gov.au/sites/default/files/2026-05/IRAP%20Training%20Course%20and%20Assessment%20Guidance.pdf)
+The course assumes existing hands-on technical experience; it cannot teach every skill you might need for an assessment. ASD makes this expectation clear in its [IRAP Training Course and Assessment Guidance](https://www.cyber.gov.au/sites/default/files/2026-05/IRAP%20Training%20Course%20and%20Assessment%20Guidance.pdf).
 
 If your command-line skills are rusty, start with your own system. On Windows, commands such as `whoami`, `hostname` and `ipconfig` provide a simple introduction. Then move on to inspecting security settings, permissions, services and logs, and relating what you observe to specific ISM requirements.
 
-For a multi-host Active Directory practice environment, consider [Game of Active Directory (GOAD), which supports deployment through Ludus](https://orange-cyberdefense.github.io/GOAD/providers/ludus/). [Game Of Active Directory](https://orange-cyberdefense.github.io/GOAD/providers/ludus/)
+For a multi-host Active Directory practice environment, consider [Game of Active Directory (GOAD), which supports deployment through Ludus](https://orange-cyberdefense.github.io/GOAD/providers/ludus/).
 
 Your favourite AI can help explain unfamiliar commands and suggest testing approaches. Make sure you understand what a command does before running it and can interpret the output yourself.
 
@@ -156,6 +170,9 @@ Your favourite AI can help explain unfamiliar commands and suggest testing appro
     loading="lazy"
     style="display: block; margin: 0 auto; max-width: 100%; height: auto;"
   />
+    <figcaption style="text-align: center; margin: 0.5rem 0 0; font-size: 0.9em; font-style: italic;">
+  Trying to summon evidence that a control is actually effective
+  </figcaption>
 </figure>
 
 #### Use Tools to Work Efficiently
@@ -174,7 +191,7 @@ You can then use AI to help organise and polish those notes. The insights should
 I recommend completing the controls matrix before finalising the assessment report. Recording your evidence, testing and findings in the matrix gives you a solid foundation for explaining the overall assessment outcome.
 
 ### Give the Assessment Report the Attention It Deserves
-By the time I reached the report, I was tired and ready to be finished. It still needed one last push.
+By the time I reached writing the report, I was tired and ready to be finished. It still needed one last push.
 
 ![one does not meme](/images/irap-2/one-does-not.jpg)
 
@@ -185,6 +202,6 @@ If your evidence is organised and your controls matrix is complete, writing the 
 ## Summary
 I hope this post has given you a clearer idea of what to expect from the IRAP 2.0 course and how to prepare. The course combines instruction with practical assessment activities and assumes you already understand Australian Government security frameworks, including the ISM, and can apply a range of assessment techniques. Arrive ready to draw on that experience, test controls directly and explain what the evidence demonstrates.
 
-If you have questions about my experience, feel free to contact me at [james@jdsecurity.dev](mailto:james@jdsecurity.dev). I’m happy to share advice, but non-public course material and exam content are off limits—nice try, though!
+If you have questions about my experience, feel free to contact me at [james@jdsecurity.dev](mailto:james@jdsecurity.dev). I’m happy to share advice, but non-public course material and exam content are off limits, nice try, though!
 
 Good luck with the course and your journey as an IRAP assessor!
