@@ -42,7 +42,7 @@ Consider ISM-1622:
 
 > PowerShell is configured to use Constrained Language Mode.
 
-You could review the system’s security documentation or ask an administrator whether this has been configured. However, to obtain stronger evidence that this control is implemented and operating effectively, we should perform additional tests. To do this, open PowerShell on an endpoint and inspect the current session’s language mode:
+You could review the system’s security documentation or ask an administrator whether this has been configured. However, to obtain stronger evidence that this control is implemented and operating effectively, we should perform additional tests. To do this, open PowerShell on an endpoint and inspect the current session’s language mode by running the following command:
 
 ```powershell
 $ExecutionContext.SessionState.LanguageMode
@@ -51,7 +51,7 @@ $ExecutionContext.SessionState.LanguageMode
 If the command returns `ConstrainedLanguage`, you have confirmed that the session you examined is operating in Constrained Language Mode and ISM-1622 has been implemented. To take this a step further, to test if Constrained Language Mode is operating effectively, you could attempt a benign operation that Constrained Language Mode should restrict and check whether it is blocked. To do this, open PowerShell on an endpoint and run the following command:
 
 ```powershell
-[System.Console]::WriteLine("Testing CLM")
+[System.Console]::WriteLine("Testing Constrained Language Mode")
 ```
 
 If the command returns `Cannot invoke method. Method invocation is supported only on core types in this language mode.` you have confirmed that not only is ISM-1622 is implemented, but that it is operating effectively (remember to take a screenshot!). This illustrates an important distinction: inspecting a configuration tells you how something is set up; testing its behaviour helps establish whether it works as intended.
