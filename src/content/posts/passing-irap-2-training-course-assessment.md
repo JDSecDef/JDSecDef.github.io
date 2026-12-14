@@ -85,7 +85,7 @@ The IRAP exam is open-book, allowing you to use the internet as well as AI. I us
     style="display: block; margin: 0 auto; max-width: 100%; height: auto;"
   />
   <figcaption style="text-align: center; margin: 0.5rem 0 0; font-size: 0.9em; font-style: italic;">
-    Me, from the exam proctorsgit  perspective, with 10 minutes remaining
+    Me, from the exam proctors perspective, with 10 minutes remaining
   </figcaption>
 </figure>
 
